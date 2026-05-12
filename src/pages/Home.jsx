@@ -1,32 +1,36 @@
-import React from "react";
-import Navbar from "@/components/mainComp/Navbar";
-import Hero from "@/components/mainComp/Hero";
-import TrendyPlant from "@/components/mainComp/TrendyPlant";
-import SellingPlant from "@/components/sellingComp/SellingPlant";
-import Testimonials from "@/components/reviewComp/Testimonials";
-import BestPlant from "@/components/BestPlant";
-import Footer from "@/components/Footer";
+import Navbar from "@/components/layout/Navbar";
+import HeroSection from "@/components/sections/HeroSection";
+import TrendingPlants from "@/components/sections/TrendingPlants";
+import BestSellerSection from "@/components/sections/BestSellerSection";
+import TestimonialsSection from "@/components/sections/TestimonialsSection";
+import FeaturedPlants from "@/components/sections/FeaturedPlants";
+import Footer from "@/components/layout/Footer";
+
+import { images } from "@/assets/assets";
 
 const Home = () => {
   return (
     <>
+      {/* Hero Background */}
       <div
-        className="relative w-full bg-local bg-center bg-no-repeat"
+        className="relative w-full bg-cover bg-center bg-no-repeat"
         style={{
-          backgroundImage: `url('/assets/banner.jpg')`,
-          backgroundSize: window.innerWidth < 640 ? "cover" : "100% auto",
-          backgroundPosition: window.innerWidth < 640 ? "center top" : "center -280px",
-        }}>
-        <div>
-          <Navbar />
-          <Hero /> {/* Wrapped for BackGround image */}
-          <TrendyPlant />
-        </div>
+          backgroundImage: `url(${images.bannerBg})`,
+        }}
+      >
+        <Navbar />
+
+        <main>
+          <HeroSection />
+          <TrendingPlants />
+        </main>
       </div>
+
+      {/* Other Sections */}
       <div className="bg-[#1B2316]">
-        <SellingPlant />
-        <Testimonials />
-        <BestPlant />
+        <BestSellerSection />
+        <TestimonialsSection />
+        <FeaturedPlants />
         <Footer />
       </div>
     </>

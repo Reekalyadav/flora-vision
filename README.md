@@ -28,11 +28,11 @@ The project focuses on clean component architecture, modern design principles, a
 
   -src
   -assets/img && assest.js
-  -component/mainComp-> Hero, Navbar, TrendyPlant,
-          /reuseComp-> SectionTitle, GlassCard, Button,
+  -component/mainComp-> HeroSection, Navbar, TrendingPlant,
+          /reuseComp-> SectionHeading, GlassCard, Button,
           /reviewComp-> Testimonial,
-          /sellingComp-> SellingPlant, PlantCard,
-          BestPlant,Footer
+          /sellingComp-> BestSellerSection, ProductCard,
+    FeaturedPlants,Footer
   -pages/Home
 
 -App.jsx
